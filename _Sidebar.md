@@ -8,7 +8,7 @@
     * [Creatures](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Creatures)
     * [Player Characters](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Player-Characters)
     * [Tilesets](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Tilesets)
-    * [Maps-Tiles](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Maps%E2%80%90Tiles)
+    * [Maps-Tiles](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Map%E2%80%90Tiles)
     * [Map Data and Scripts](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Map%E2%80%90Data%E2%80%90and%E2%80%90Scripts)
     * [Battles](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Battles)
   * [Roadmap](https://github.com/Realmz-Castle/Realmz-Remake/wiki/Roadmap)
