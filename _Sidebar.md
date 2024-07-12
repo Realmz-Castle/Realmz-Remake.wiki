@@ -1,5 +1,4 @@
   * [Home](https://github.com/Realmz-Castle/Realmz-Remake/wiki/Home)
-  * [Installation](https://github.com/Realmz-Castle/Realmz-Remake/wiki/Installation)
   * [Remake Manual](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Introduction)
     * [Folders](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Folders)
     * [Traits](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Traits)
@@ -11,4 +10,3 @@
     * [Map-Tiles](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Map%E2%80%90Tiles)
     * [Map Data and Scripts](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Map-Data-and-Scripts)
     * [Battles](https://github.com/Realmz-Castle/Realmz-Remake/wiki/RemakeManual-%E2%80%90-Battles)
-  * [Roadmap](https://github.com/Realmz-Castle/Realmz-Remake/wiki/Roadmap)
