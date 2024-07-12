@@ -1,3 +1,3 @@
 # Welcome to the Realmz-Remake wiki!
 
-### Manual for development
+See the sidebar for contents!
